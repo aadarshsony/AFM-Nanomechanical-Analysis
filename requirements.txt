@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+pandas
+h5py
+gwyfile
+openpyxl
+# Nanosurf's `nanosurf` Python package is vendor-provided and should be installed
+# through the Nanosurf software/environment rather than from this requirements file.
