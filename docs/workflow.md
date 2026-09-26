@@ -9,9 +9,10 @@
 5. Determine the contact point using the shared piecewise-contact routine.
 6. Convert detector response to deflection and force using calibration parameters.
 7. Calculate indentation relative to the contact point.
-8. Select the Hertz fitting interval.
-9. Fit the force-indentation relationship and generate spatial maps.
-10. Export numerical results and optional Gwyddion maps.
+8. Apply the optional finite-thickness/bottom-effect correction using the
+   sample thickness and tip radius.
+9. Fit the corrected force-indentation relationship.
+10. Generate Young's modulus and indentation maps.
 
 ## WaveMode NMA
 
