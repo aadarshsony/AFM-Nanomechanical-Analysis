@@ -52,7 +52,12 @@ The converter scripts use Nanosurf NHF data and export intermediate text/CSV dat
 
 ### 3. Hertz fitting
 
-`hertz_model()` implements the Hertz force-indentation relationship. The fitting workflow can include a contact-point offset as a fitted parameter and can optionally apply a finite-thickness/bottom-effect correction.
+For supported lipid bilayer samples, the analysis includes an optional finite-thickness
+(bottom-effect) correction to account for the influence of the underlying
+substrate on the measured mechanical response.
+
+The correction uses the sample thickness and tip radius together with the
+measured indentation when calculating the corrected Hertzian response.
 
 ### 4. Young's modulus maps
 
